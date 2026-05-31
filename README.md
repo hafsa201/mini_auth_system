@@ -1,9 +1,10 @@
 Mini Authentication System (Python)
-Description
+
+Description:
 
 This is a simple authentication system built using Python. It allows users to sign up and log in using file-based storage.
 
-Features
+Features:
  -User signup system
 - User login system
  -File handling for storing user data
